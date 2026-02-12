@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse all Smart City Services — Electricians, Plumbers, Construction Teams, Painters, Healthcare & Maintenance.">
+    <title>Services — Smart City Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🏙️</div>
+                SmartCity
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="workers.html">Workers</a>
+                <a href="booking.html">Book Now</a>
+                <a href="register.html">Register as Worker</a>
+                <a href="about.html">About</a>
+            </div>
+            <a href="register.html" class="btn btn-primary btn-sm nav-cta">Join as Worker</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-label">What We Offer</span>
+            <h1 class="section-title">Our <span class="gradient-text">Services</span></h1>
+            <p class="section-subtitle">Comprehensive service categories with verified professionals. Book individually
+                or as a team.</p>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    <section class="section">
+        <div class="container">
+            <div class="services-grid">
+
+                <!-- Electrician -->
+                <div class="service-card reveal">
+                    <div class="service-icon">⚡</div>
+                    <h3>Electrical Services</h3>
+                    <p>Complete electrical solutions including wiring, panel upgrades, lighting installation, appliance
+                        repair, safety inspections, and emergency electrical work. All electricians are licensed and
+                        verified.</p>
+                    <div class="service-tags">
+                        <span class="tag">Wiring</span>
+                        <span class="tag">Repairs</span>
+                        <span class="tag">Installation</span>
+                        <span class="tag">Safety</span>
+                    </div>
+                    <div style="margin-top:20px;display:flex;gap:10px">
+                        <a href="booking.html?service=Electrician" class="btn btn-primary btn-sm">Book Worker</a>
+                    </div>
+                </div>
+
+                <!-- Plumber -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🔧</div>
+                    <h3>Plumbing Services</h3>
+                    <p>Expert plumbing including pipe installation, leak detection and repair, bathroom & kitchen
+                        fitting, drainage cleaning, water heater service, and sewage solutions.</p>
+                    <div class="service-tags">
+                        <span class="tag">Pipe Fitting</span>
+                        <span class="tag">Leak Repair</span>
+                        <span class="tag">Drainage</span>
+                        <span class="tag">Emergency</span>
+                    </div>
+                    <div style="margin-top:20px;display:flex;gap:10px">
+                        <a href="booking.html?service=Plumber" class="btn btn-primary btn-sm">Book Worker</a>
+                    </div>
+                </div>
+
+                <!-- Construction -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🏗️</div>
+                    <h3>Construction Work</h3>
+                    <p>Residential and commercial construction services — foundation work, masonry, structural building,
+                        renovation, demolition, and complete project management with experienced teams.</p>
+                    <div class="service-tags">
+                        <span class="tag">Building</span>
+                        <span class="tag">Renovation</span>
+                        <span class="tag">Masonry</span>
+                        <span class="tag tag-team">👥 Team Available</span>
+                    </div>
+                    <div style="margin-top:20px;display:flex;gap:10px">
+                        <a href="booking.html?service=Construction" class="btn btn-primary btn-sm">Book Worker</a>
+                        <a href="booking.html?service=Construction&team=true" class="btn btn-team btn-sm">Book Team</a>
+                    </div>
+                </div>
+
+                <!-- Painter -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🎨</div>
+                    <h3>Painting Services</h3>
+                    <p>Professional painting for interiors, exteriors, texture coatings, wallpapering, waterproofing
+                        paint, and decorative finishes. Teams available for large-scale projects.</p>
+                    <div class="service-tags">
+                        <span class="tag">Interior</span>
+                        <span class="tag">Exterior</span>
+                        <span class="tag">Texture</span>
+                        <span class="tag tag-team">👥 Team Available</span>
+                    </div>
+                    <div style="margin-top:20px;display:flex;gap:10px">
+                        <a href="booking.html?service=Painter" class="btn btn-primary btn-sm">Book Worker</a>
+                        <a href="booking.html?service=Painter&team=true" class="btn btn-team btn-sm">Book Team</a>
+                    </div>
+                </div>
+
+                <!-- Healthcare -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🏥</div>
+                    <h3>Healthcare Assistance</h3>
+                    <p>Home healthcare support including elderly care, physiotherapy assistance, post-surgery care,
+                        basic medical aid, and health monitoring. Individual professional care at your doorstep.</p>
+                    <div class="service-tags">
+                        <span class="tag">Elder Care</span>
+                        <span class="tag">Home Health</span>
+                        <span class="tag">Medical Aid</span>
+                        <span class="tag">Individual Only</span>
+                    </div>
+                    <div style="margin-top:20px;display:flex;gap:10px">
+                        <a href="booking.html?service=Healthcare" class="btn btn-primary btn-sm">Book Worker</a>
+                    </div>
+                </div>
+
+                <!-- Maintenance -->
+                <div class="service-card reveal">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Maintenance & Repair</h3>
+                    <p>General maintenance services including carpentry, fixture repairs, AC servicing, appliance
+                        repair, deep cleaning, and facility upkeep for homes and offices.</p>
+                    <div class="service-tags">
+                        <span class="tag">Carpentry</span>
+                        <span class="tag">AC Service</span>
+                        <span class="tag">Cleaning</span>
+                        <span class="tag tag-team">👥 Team Available</span>
+                    </div>
+                    <div style="margin-top:20px;display:flex;gap:10px">
+                        <a href="booking.html?service=Maintenance" class="btn btn-primary btn-sm">Book Worker</a>
+                        <a href="booking.html?service=Maintenance&team=true" class="btn btn-team btn-sm">Book Team</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tier Info -->
+    <section class="section" style="background:var(--bg-secondary)">
+        <div class="container text-center">
+            <span class="section-label">Pricing</span>
+            <h2 class="section-title">Experience-Based <span class="gradient-text">Pricing Tiers</span></h2>
+            <p class="section-subtitle">Worker rates are determined by their experience and customer ratings — ensuring
+                fair compensation for quality service.</p>
+            <div class="pricing-tiers" style="max-width:800px;margin:0 auto;">
+                <div class="pricing-tier reveal">
+                    <h4>🌱 Junior</h4>
+                    <div class="tier-years">0 – 3 years exp.</div>
+                    <div class="tier-mult">1.0×</div>
+                    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:8px">Base rate, great value</p>
+                </div>
+                <div class="pricing-tier reveal">
+                    <h4>📈 Mid-Level</h4>
+                    <div class="tier-years">4 – 7 years exp.</div>
+                    <div class="tier-mult">1.15×</div>
+                    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:8px">Experienced & efficient</p>
+                </div>
+                <div class="pricing-tier reveal">
+                    <h4>⭐ Senior</h4>
+                    <div class="tier-years">8 – 12 years exp.</div>
+                    <div class="tier-mult">1.35×</div>
+                    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:8px">Trusted professional</p>
+                </div>
+                <div class="pricing-tier reveal">
+                    <h4>👑 Expert</h4>
+                    <div class="tier-years">13+ years exp.</div>
+                    <div class="tier-mult">1.55×</div>
+                    <p style="font-size:0.78rem;color:var(--text-muted);margin-top:8px">Master craftsman</p>
+                </div>
+            </div>
+            <div style="margin-top:48px">
+                <a href="workers.html" class="btn btn-primary">View Worker Profiles & Prices →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-icon">🏙️</div>
+                        SmartCity Services
+                    </a>
+                    <p>Connecting verified skilled workers with service seekers through a transparent, trust-based
+                        digital platform.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="services.html">Services</a>
+                    <a href="workers.html">Find Workers</a>
+                    <a href="booking.html">Book Now</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="services.html">Electricians</a>
+                    <a href="services.html">Plumbers</a>
+                    <a href="services.html">Construction</a>
+                    <a href="services.html">Painters</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Hybrid Booking</h4>
+                    <a href="https://t.me/smart_city_services_bot" target="_blank">✈️ Telegram Bot (Demo)</a>
+                    <a href="#" style="opacity:0.5;cursor:not-allowed;pointer-events:none">📞 Call Center 🚧</a>
+                    <a href="register.html">Worker Registration</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Smart City Services. All rights reserved.</span>
+                <span>Aligned with Smart Cities Mission & Digital India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

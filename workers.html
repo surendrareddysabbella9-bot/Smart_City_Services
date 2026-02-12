@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse verified skilled workers — view ratings, experience, pricing, and book instantly.">
+    <title>Workers — Smart City Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🏙️</div>
+                SmartCity
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="workers.html">Workers</a>
+                <a href="booking.html">Book Now</a>
+                <a href="register.html">Register as Worker</a>
+                <a href="about.html">About</a>
+            </div>
+            <a href="register.html" class="btn btn-primary btn-sm nav-cta">Join as Worker</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-label">Verified Professionals</span>
+            <h1 class="section-title">Our <span class="gradient-text">Workers</span></h1>
+            <p class="section-subtitle">Browse verified workers with transparent ratings, experience levels, and dynamic
+                pricing.</p>
+        </div>
+    </section>
+
+    <!-- Filters + Workers -->
+    <section class="section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters-bar reveal">
+                <select class="filter-select" id="filter-service">
+                    <option value="all">All Services</option>
+                    <option value="Electrician">⚡ Electrician</option>
+                    <option value="Plumber">🔧 Plumber</option>
+                    <option value="Construction">🏗️ Construction</option>
+                    <option value="Painter">🎨 Painter</option>
+                    <option value="Healthcare">🏥 Healthcare</option>
+                    <option value="Maintenance">🛠️ Maintenance</option>
+                </select>
+                <select class="filter-select" id="filter-sort">
+                    <option value="rating-high">⭐ Rating: High to Low</option>
+                    <option value="rating-low">Rating: Low to High</option>
+                    <option value="price-high">💰 Price: High to Low</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="experience">📅 Most Experienced</option>
+                </select>
+            </div>
+
+            <!-- Workers Grid -->
+            <div class="workers-grid" id="workers-container"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-icon">🏙️</div>
+                        SmartCity Services
+                    </a>
+                    <p>Connecting verified skilled workers with service seekers through a transparent, trust-based
+                        digital platform.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="services.html">Services</a>
+                    <a href="workers.html">Find Workers</a>
+                    <a href="booking.html">Book Now</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="services.html">Electricians</a>
+                    <a href="services.html">Plumbers</a>
+                    <a href="services.html">Construction</a>
+                    <a href="services.html">Painters</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Hybrid Booking</h4>
+                    <a href="https://t.me/smart_city_services_bot" target="_blank">✈️ Telegram Bot (Demo)</a>
+                    <a href="#" style="opacity:0.5;cursor:not-allowed;pointer-events:none">📞 Call Center 🚧</a>
+                    <a href="register.html">Worker Registration</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Smart City Services. All rights reserved.</span>
+                <span>Aligned with Smart Cities Mission & Digital India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

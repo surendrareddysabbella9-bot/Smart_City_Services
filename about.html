@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About Smart City Services — Our mission, architecture, technology stack, and future vision.">
+    <title>About — Smart City Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🏙️</div>
+                SmartCity
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="workers.html">Workers</a>
+                <a href="booking.html">Book Now</a>
+                <a href="register.html">Register as Worker</a>
+                <a href="about.html">About</a>
+            </div>
+            <a href="register.html" class="btn btn-primary btn-sm nav-cta">Join as Worker</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-label">About Us</span>
+            <h1 class="section-title">About <span class="gradient-text">Smart City Services</span></h1>
+            <p class="section-subtitle">A technology-driven platform connecting verified skilled workers with service
+                seekers — transparently and inclusively.</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section">
+        <div class="container">
+            <div class="team-section reveal" style="grid-template-columns: 1fr 1fr;">
+                <div class="team-content">
+                    <span class="section-label">Our Mission</span>
+                    <h2>Empowering Workers, <span class="gradient-text">Enabling Trust</span></h2>
+                    <p>In today's rapidly urbanizing society, access to reliable and trustworthy skilled workers remains
+                        a significant challenge. Customers depend on informal networks, while skilled workers lack
+                        digital visibility and face exploitation by middlemen.</p>
+                    <p style="color:var(--text-secondary);margin-top:16px">Smart City Services bridges this gap by
+                        creating a unified, trust-based digital platform that directly connects verified workers with
+                        service seekers — ensuring transparency, safety, and fairness for all.</p>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:20px;">
+                    <div
+                        style="display:flex;align-items:center;gap:16px;background:var(--bg-glass);border-radius:var(--radius-md);padding:20px;border:1px solid var(--border-glass)">
+                        <div style="font-size:2rem;">🎯</div>
+                        <div>
+                            <h4 style="font-weight:700;margin-bottom:4px">Worker Empowerment</h4>
+                            <p style="font-size:0.85rem;color:var(--text-secondary)">Stable employment, fair wages, and
+                                elimination of middlemen for skilled workers.</p>
+                        </div>
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:16px;background:var(--bg-glass);border-radius:var(--radius-md);padding:20px;border:1px solid var(--border-glass)">
+                        <div style="font-size:2rem;">🛡️</div>
+                        <div>
+                            <h4 style="font-weight:700;margin-bottom:4px">Customer Safety</h4>
+                            <p style="font-size:0.85rem;color:var(--text-secondary)">Verified profiles, identity badges,
+                                and dispute resolution for peace of mind.</p>
+                        </div>
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:16px;background:var(--bg-glass);border-radius:var(--radius-md);padding:20px;border:1px solid var(--border-glass)">
+                        <div style="font-size:2rem;">🌐</div>
+                        <div>
+                            <h4 style="font-weight:700;margin-bottom:4px">Digital Inclusion</h4>
+                            <p style="font-size:0.85rem;color:var(--text-secondary)">Simple UI, local language support,
+                                designed for users with varying digital literacy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Architecture -->
+    <section class="section" style="background:var(--bg-secondary)">
+        <div class="container text-center">
+            <span class="section-label">Architecture</span>
+            <h2 class="section-title">System <span class="gradient-text">Architecture</span></h2>
+            <p class="section-subtitle">A modular, layered architecture designed for scalability, maintainability, and
+                security.</p>
+            <div class="arch-diagram">
+                <div class="arch-layer reveal">
+                    <div class="layer-icon">🖥️</div>
+                    <h3>Presentation Layer</h3>
+                    <p>Web-based UI for workers, customers, and admins. Responsive, accessible, and user-friendly design
+                        with role-based dashboards.</p>
+                </div>
+                <div class="arch-layer reveal">
+                    <div class="layer-icon">⚙️</div>
+                    <h3>Application Layer</h3>
+                    <p>Core business logic — worker verification, service matching, booking workflows, pricing engine,
+                        rating validation, and dispute handling.</p>
+                </div>
+                <div class="arch-layer reveal">
+                    <div class="layer-icon">🗄️</div>
+                    <h3>Data Layer</h3>
+                    <p>Secure storage of user profiles, verification details, service records, bookings, ratings, and
+                        transaction logs.</p>
+                </div>
+            </div>
+
+            <!-- System Modules -->
+            <div style="margin-top:64px">
+                <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:32px">System Modules</h3>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-icon">👷</div>
+                        <h3>Worker Module</h3>
+                        <p>Registration, skill selection, verification status, availability management, and profile
+                            updates.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">👤</div>
+                        <h3>Customer Module</h3>
+                        <p>Service search, verified worker browsing, booking management, and post-service feedback.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">✓</div>
+                        <h3>Verification Module</h3>
+                        <p>Identity checks, skill validation, government ID verification, and approval workflows.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">📋</div>
+                        <h3>Booking Module</h3>
+                        <p>Service requests, scheduling, digital job agreements, status tracking, and team booking
+                            management.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">⭐</div>
+                        <h3>Rating Module</h3>
+                        <p>Post-completion ratings, review authenticity monitoring, and unfair rating appeals system.
+                        </p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">🤝</div>
+                        <h3>Support Module</h3>
+                        <p>Issue reporting, conflict resolution, platform-level support, and accountability tracking.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="section">
+        <div class="container text-center">
+            <span class="section-label">Tech Stack</span>
+            <h2 class="section-title">Built With <span class="gradient-text">Modern Technology</span></h2>
+            <p class="section-subtitle">A carefully selected technology stack ensuring reliability, security, and future
+                scalability.</p>
+            <div class="tech-stack-grid">
+                <div class="tech-item reveal">
+                    <div class="tech-icon">📄</div>
+                    <h4>HTML5</h4>
+                    <p>Semantic structure</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">🎨</div>
+                    <h4>CSS3</h4>
+                    <p>Responsive styling</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">⚡</div>
+                    <h4>JavaScript</h4>
+                    <p>Client-side logic</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">🟢</div>
+                    <h4>Node.js</h4>
+                    <p>Backend server</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">🔗</div>
+                    <h4>REST APIs</h4>
+                    <p>Frontend-backend bridge</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">🐬</div>
+                    <h4>MySQL</h4>
+                    <p>Relational data store</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">🍃</div>
+                    <h4>MongoDB</h4>
+                    <p>Flexible NoSQL option</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">📦</div>
+                    <h4>Git</h4>
+                    <p>Version control</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">💻</div>
+                    <h4>VS Code</h4>
+                    <p>Development IDE</p>
+                </div>
+                <div class="tech-item reveal">
+                    <div class="tech-icon">🌐</div>
+                    <h4>Nginx</h4>
+                    <p>Web server</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="section" style="background:var(--bg-secondary)">
+        <div class="container text-center">
+            <span class="section-label">Key Features</span>
+            <h2 class="section-title">What Makes Us <span class="gradient-text">Different</span></h2>
+            <p class="section-subtitle">Features designed for real-world impact, inclusivity, and trust.</p>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">🔐</div>
+                    <h3>Verified Workers</h3>
+                    <p>Government ID verification, skill validation, and verification badges before workers can offer
+                        services.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">💰</div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Dynamic pricing based on rating and experience with clear formulas — no hidden charges or
+                        surprise fees.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">👥</div>
+                    <h3>Team Booking</h3>
+                    <p>Book entire teams of 2-10 workers for large projects with automatic 10% group discounts.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">⭐</div>
+                    <h3>Fair Ratings</h3>
+                    <p>Ratings enabled only after job completion with worker appeal options for unfair reviews.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">📱</div>
+                    <h3>Simple & Accessible</h3>
+                    <p>Designed for users with varying digital literacy levels, with local language support planned.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">🏛️</div>
+                    <h3>Smart City Aligned</h3>
+                    <p>Supports Smart Cities Mission and Digital India goals for organized, inclusive service delivery.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Enhancements -->
+    <section class="section">
+        <div class="container text-center">
+            <span class="section-label">Roadmap</span>
+            <h2 class="section-title">Future <span class="gradient-text">Enhancements</span></h2>
+            <p class="section-subtitle">Our vision for the next phases of Smart City Services development.</p>
+            <div class="steps-grid" style="grid-template-columns:repeat(auto-fill, minmax(240px,1fr));">
+                <div class="step-card reveal">
+                    <div class="step-number">📱</div>
+                    <h3>Mobile Apps</h3>
+                    <p>Native Android and iOS applications for better accessibility.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">🤖</div>
+                    <h3>AI Recommendations</h3>
+                    <p>Smart matching based on preferences, location, and history.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">🎙️</div>
+                    <h3>Voice Booking</h3>
+                    <p>Voice-assisted booking and call-center support for low-literacy users.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">🏛️</div>
+                    <h3>Govt. Integration</h3>
+                    <p>Partnerships with municipal bodies and smart city management systems.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">🛡️</div>
+                    <h3>Insurance</h3>
+                    <p>Service-level insurance and worker safety coverage.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">📊</div>
+                    <h3>Analytics</h3>
+                    <p>Data-driven service demand monitoring and performance insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background:var(--bg-secondary)">
+        <div class="container text-center">
+            <h2 class="section-title">Ready to <span class="gradient-text">Get Started?</span></h2>
+            <p class="section-subtitle" style="margin-bottom:32px">Join thousands of verified workers and satisfied
+                customers on Smart City Services.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+                <a href="booking.html" class="btn btn-primary">Book a Worker →</a>
+                <a href="workers.html" class="btn btn-secondary">Browse Workers</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-icon">🏙️</div>
+                        SmartCity Services
+                    </a>
+                    <p>Connecting verified skilled workers with service seekers through a transparent, trust-based
+                        digital platform.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="services.html">Services</a>
+                    <a href="workers.html">Find Workers</a>
+                    <a href="booking.html">Book Now</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="services.html">Electricians</a>
+                    <a href="services.html">Plumbers</a>
+                    <a href="services.html">Construction</a>
+                    <a href="services.html">Painters</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Hybrid Booking</h4>
+                    <a href="https://t.me/smart_city_services_bot" target="_blank">✈️ Telegram Bot (Demo)</a>
+                    <a href="#" style="opacity:0.5;cursor:not-allowed;pointer-events:none">📞 Call Center 🚧</a>
+                    <a href="register.html">Worker Registration</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Smart City Services. All rights reserved.</span>
+                <span>Aligned with Smart Cities Mission & Digital India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

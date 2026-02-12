@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Book a verified worker or team for your service needs. Transparent pricing with team discounts.">
+    <title>Book a Service — Smart City Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🏙️</div>
+                SmartCity
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="workers.html">Workers</a>
+                <a href="booking.html">Book Now</a>
+                <a href="register.html">Register as Worker</a>
+                <a href="about.html">About</a>
+            </div>
+            <a href="register.html" class="btn btn-primary btn-sm nav-cta">Join as Worker</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-label">Book a Service</span>
+            <h1 class="section-title">Book a <span class="gradient-text">Worker or Team</span></h1>
+            <p class="section-subtitle">Fill in the details below to book a verified worker. Need multiple workers?
+                Toggle to Team mode for a 10% discount.</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section">
+        <div class="container">
+            <div class="booking-layout">
+
+                <!-- Form -->
+                <div class="form-card reveal">
+                    <form id="booking-form">
+                        <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:28px;">Service Details</h3>
+
+                        <div class="form-group">
+                            <label for="customer-name">Your Name</label>
+                            <input type="text" class="form-control" id="customer-name"
+                                placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-phone">Phone Number</label>
+                            <input type="tel" class="form-control" id="customer-phone" placeholder="+91 XXXXX XXXXX"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service-select">Service Category</label>
+                            <select class="form-control" id="service-select" required>
+                                <option value="">Select a service</option>
+                                <option value="Electrician">⚡ Electrician</option>
+                                <option value="Plumber">🔧 Plumber</option>
+                                <option value="Construction">🏗️ Construction</option>
+                                <option value="Painter">🎨 Painter</option>
+                                <option value="Healthcare">🏥 Healthcare</option>
+                                <option value="Maintenance">🛠️ Maintenance</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Booking Type</label>
+                            <div class="toggle-group">
+                                <button type="button" class="toggle-option active" data-type="individual">👤 Individual
+                                    Worker</button>
+                                <button type="button" class="toggle-option" data-type="team">👥 Team / Troupe</button>
+                            </div>
+                            <div class="team-size-group" id="team-size-group">
+                                <label style="margin-top:12px;margin-bottom:10px;display:block">Team Size</label>
+                                <div class="team-size-selector">
+                                    <button type="button" class="team-size-btn active" data-size="2">2</button>
+                                    <button type="button" class="team-size-btn" data-size="3">3</button>
+                                    <button type="button" class="team-size-btn" data-size="4">4</button>
+                                    <button type="button" class="team-size-btn" data-size="5">5</button>
+                                    <button type="button" class="team-size-btn" data-size="6">6</button>
+                                    <button type="button" class="team-size-btn" data-size="7">7</button>
+                                    <button type="button" class="team-size-btn" data-size="8">8</button>
+                                    <button type="button" class="team-size-btn" data-size="9">9</button>
+                                    <button type="button" class="team-size-btn" data-size="10">10</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job-description">Job Description</label>
+                            <textarea class="form-control" id="job-description"
+                                placeholder="Describe the work you need done..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job-location">Location</label>
+                            <input type="text" class="form-control" id="job-location"
+                                placeholder="Enter your address or locality" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job-date">Preferred Date</label>
+                            <input type="date" class="form-control" id="job-date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job-time">Preferred Time</label>
+                            <input type="time" class="form-control" id="job-time" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+                            Confirm Booking →
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Summary -->
+                <div class="summary-card reveal">
+                    <h3>📋 Booking Summary</h3>
+                    <div id="booking-summary">
+                        <div class="summary-row"><span class="label">Service</span><span class="value">Select a
+                                service</span></div>
+                        <div class="summary-row"><span class="label">Booking Type</span><span class="value">👤
+                                Individual</span></div>
+                        <div class="summary-row"><span class="label">Est. Rate / Hour</span><span class="value">—</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span class="label" style="font-weight:700">Total / Hour</span>
+                            <span class="value">—</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border-glass)">
+                        <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:16px">💡 Pricing Info</h4>
+                        <p style="font-size:0.82rem;color:var(--text-secondary);line-height:1.8;margin-bottom:12px">
+                            Prices are based on worker <strong style="color:var(--accent-5)">rating</strong> and <strong
+                                style="color:var(--accent-2)">experience tier</strong>. Higher-rated, more experienced
+                            workers may charge more — but deliver premium quality.
+                        </p>
+                        <p style="font-size:0.82rem;color:var(--text-secondary);line-height:1.8">
+                            <strong style="color:var(--accent-4)">Team bookings</strong> get an automatic <strong>10%
+                                discount</strong> on the combined hourly rate.
+                        </p>
+                    </div>
+
+                    <div style="margin-top:24px;padding-top:24px;border-top:1px solid var(--border-glass)">
+                        <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:12px">✓ What's Included</h4>
+                        <ul style="font-size:0.82rem;color:var(--text-secondary);line-height:2.2">
+                            <li>✓ Verified worker profiles</li>
+                            <li>✓ Digital job agreement</li>
+                            <li>✓ Post-service rating</li>
+                            <li>✓ Dispute resolution support</li>
+                            <li>✓ Identity verification badge</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal -->
+    <div class="modal-overlay" id="confirmation-modal">
+        <div class="modal">
+            <div class="modal-icon">✓</div>
+            <h2>Booking Confirmed!</h2>
+            <p>Your service request has been submitted successfully.</p>
+            <div class="booking-id" id="booking-id">SCS-XXXXXX</div>
+            <p style="font-size:0.85rem">A verified worker will contact you shortly to confirm.</p>
+            <button class="btn btn-primary" onclick="closeModal('confirmation-modal')"
+                style="margin-top:8px">Done</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-icon">🏙️</div>
+                        SmartCity Services
+                    </a>
+                    <p>Connecting verified skilled workers with service seekers through a transparent, trust-based
+                        digital platform.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="services.html">Services</a>
+                    <a href="workers.html">Find Workers</a>
+                    <a href="booking.html">Book Now</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="services.html">Electricians</a>
+                    <a href="services.html">Plumbers</a>
+                    <a href="services.html">Construction</a>
+                    <a href="services.html">Painters</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Hybrid Booking</h4>
+                    <a href="https://t.me/smart_city_services_bot" target="_blank">✈️ Telegram Bot (Demo)</a>
+                    <a href="#" style="opacity:0.5;cursor:not-allowed;pointer-events:none">📞 Call Center 🚧</a>
+                    <a href="register.html">Worker Registration</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Smart City Services. All rights reserved.</span>
+                <span>Aligned with Smart Cities Mission & Digital India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

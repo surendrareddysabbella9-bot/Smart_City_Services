@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Register as a verified worker on Smart City Services — get more jobs, fair pay, and digital visibility.">
+    <title>Worker Registration — Smart City Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏙️</text></svg>">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🏙️</div>
+                SmartCity
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="workers.html">Workers</a>
+                <a href="booking.html">Book Now</a>
+                <a href="register.html">Register as Worker</a>
+                <a href="about.html">About</a>
+            </div>
+            <a href="register.html" class="btn btn-primary btn-sm nav-cta">Join as Worker</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-label">Join Our Platform</span>
+            <h1 class="section-title">Register as a <span class="gradient-text">Skilled Worker</span></h1>
+            <p class="section-subtitle">Get verified, get visible, get more work. Join thousands of professionals
+                earning fair wages through Smart City Services.</p>
+        </div>
+    </section>
+
+    <!-- Why Register Section -->
+    <section class="section">
+        <div class="container">
+            <div class="team-section reveal" style="grid-template-columns: 1fr 1fr;">
+                <div class="team-content">
+                    <span class="section-label"
+                        style="background:rgba(16,185,129,0.1);color:var(--accent-4);border-color:rgba(16,185,129,0.2)">Worker
+                        Benefits</span>
+                    <h2>Why <span class="gradient-text">Register?</span></h2>
+                    <p>Smart City Services empowers skilled workers by removing middlemen and providing direct access to
+                        customers.</p>
+                    <div class="team-features">
+                        <div class="team-feature">
+                            <div class="team-feature-icon">✓</div>
+                            <span>Get a <strong>Verified Badge</strong> — customers trust verified workers more</span>
+                        </div>
+                        <div class="team-feature">
+                            <div class="team-feature-icon">💰</div>
+                            <span><strong>Fair pricing</strong> based on your rating and experience — no middleman
+                                cuts</span>
+                        </div>
+                        <div class="team-feature">
+                            <div class="team-feature-icon">📱</div>
+                            <span><strong>Digital visibility</strong> — get discovered by customers in your area</span>
+                        </div>
+                        <div class="team-feature">
+                            <div class="team-feature-icon">📋</div>
+                            <span><strong>Steady work</strong> with direct bookings and digital job agreements</span>
+                        </div>
+                        <div class="team-feature">
+                            <div class="team-feature-icon">⭐</div>
+                            <span><strong>Build your reputation</strong> through ratings after completed jobs</span>
+                        </div>
+                        <div class="team-feature">
+                            <div class="team-feature-icon">🤝</div>
+                            <span><strong>Dispute support</strong> — platform-backed conflict resolution</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:16px;">
+                    <div class="pricing-tier" style="text-align:left;padding:24px">
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+                            <span style="font-size:2rem">👷</span>
+                            <div>
+                                <h4 style="font-size:1rem;font-weight:700">5,000+</h4>
+                                <p style="font-size:0.8rem;color:var(--text-muted)">Registered Workers</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pricing-tier" style="text-align:left;padding:24px">
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+                            <span style="font-size:2rem">💼</span>
+                            <div>
+                                <h4 style="font-size:1rem;font-weight:700">25,000+</h4>
+                                <p style="font-size:0.8rem;color:var(--text-muted)">Jobs Completed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pricing-tier" style="text-align:left;padding:24px">
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+                            <span style="font-size:2rem">🏙️</span>
+                            <div>
+                                <h4 style="font-size:1rem;font-weight:700">50+</h4>
+                                <p style="font-size:0.8rem;color:var(--text-muted)">Cities Covered</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pricing-tier" style="text-align:left;padding:24px">
+                        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+                            <span style="font-size:2rem">📈</span>
+                            <div>
+                                <h4 style="font-size:1rem;font-weight:700">40%</h4>
+                                <p style="font-size:0.8rem;color:var(--text-muted)">Average Income Increase</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section" style="background:var(--bg-secondary)">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:48px">
+                <span class="section-label">Registration Form</span>
+                <h2 class="section-title">Fill Your <span class="gradient-text">Details</span></h2>
+                <p class="section-subtitle" style="margin-inline:auto">Complete the form below to register. After
+                    submission, our team will verify your identity and skills before activating your profile.</p>
+            </div>
+
+            <div class="booking-layout">
+                <!-- Form -->
+                <div class="form-card reveal">
+                    <form id="worker-register-form">
+                        <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:28px;">👷 Personal Information</h3>
+
+                        <div class="form-group">
+                            <label for="worker-name">Full Name</label>
+                            <input type="text" class="form-control" id="worker-name" placeholder="Enter your full name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-phone">Mobile Number</label>
+                            <input type="tel" class="form-control" id="worker-phone" placeholder="+91 XXXXX XXXXX"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-email">Email (Optional)</label>
+                            <input type="email" class="form-control" id="worker-email"
+                                placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-city">City / Town</label>
+                            <input type="text" class="form-control" id="worker-city"
+                                placeholder="Enter your city or town" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-address">Full Address</label>
+                            <textarea class="form-control" id="worker-address" placeholder="Enter your complete address"
+                                style="min-height:70px" required></textarea>
+                        </div>
+
+                        <h3
+                            style="font-size:1.3rem;font-weight:700;margin:36px 0 28px;padding-top:24px;border-top:1px solid var(--border-glass)">
+                            🛠️ Skill & Experience</h3>
+
+                        <div class="form-group">
+                            <label for="worker-service">Primary Service Category</label>
+                            <select class="form-control" id="worker-service" required>
+                                <option value="">Select your primary skill</option>
+                                <option value="Electrician">⚡ Electrician</option>
+                                <option value="Plumber">🔧 Plumber</option>
+                                <option value="Construction">🏗️ Construction Worker</option>
+                                <option value="Painter">🎨 Painter</option>
+                                <option value="Healthcare">🏥 Healthcare Assistant</option>
+                                <option value="Maintenance">🛠️ Maintenance & Repair</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-experience">Years of Experience</label>
+                            <select class="form-control" id="worker-experience" required>
+                                <option value="">Select experience</option>
+                                <option value="0-1">Less than 1 year</option>
+                                <option value="1-3">1 – 3 years (Junior)</option>
+                                <option value="4-7">4 – 7 years (Mid-Level)</option>
+                                <option value="8-12">8 – 12 years (Senior)</option>
+                                <option value="13+">13+ years (Expert)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-skills">Additional Skills (Optional)</label>
+                            <textarea class="form-control" id="worker-skills"
+                                placeholder="List any additional skills or specializations..."
+                                style="min-height:70px"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Available for Team/Troupe Work?</label>
+                            <div class="toggle-group">
+                                <button type="button" class="toggle-option active" data-team-reg="yes"
+                                    onclick="this.parentElement.querySelectorAll('.toggle-option').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Yes,
+                                    I can work in teams</button>
+                                <button type="button" class="toggle-option" data-team-reg="no"
+                                    onclick="this.parentElement.querySelectorAll('.toggle-option').forEach(b=>b.classList.remove('active'));this.classList.add('active')">Individual
+                                    only</button>
+                            </div>
+                        </div>
+
+                        <h3
+                            style="font-size:1.3rem;font-weight:700;margin:36px 0 28px;padding-top:24px;border-top:1px solid var(--border-glass)">
+                            🔐 Identity Verification</h3>
+
+                        <div class="form-group">
+                            <label for="worker-id-type">Government ID Type</label>
+                            <select class="form-control" id="worker-id-type" required>
+                                <option value="">Select ID type</option>
+                                <option value="aadhaar">Aadhaar Card</option>
+                                <option value="pan">PAN Card</option>
+                                <option value="voter">Voter ID</option>
+                                <option value="driving">Driving License</option>
+                                <option value="passport">Passport</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-id-number">ID Number</label>
+                            <input type="text" class="form-control" id="worker-id-number"
+                                placeholder="Enter your ID number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-id-upload">Upload ID Document (Image)</label>
+                            <input type="file" class="form-control" id="worker-id-upload" accept="image/*,.pdf"
+                                style="padding:10px">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="worker-photo">Upload Your Photo</label>
+                            <input type="file" class="form-control" id="worker-photo" accept="image/*"
+                                style="padding:10px">
+                        </div>
+
+                        <div class="form-group" style="margin-top:28px">
+                            <label
+                                style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;text-transform:none;letter-spacing:0;font-size:0.88rem;color:var(--text-secondary)">
+                                <input type="checkbox" required
+                                    style="margin-top:4px;width:18px;height:18px;accent-color:var(--accent-1)">
+                                <span>I confirm that the information provided is accurate. I agree to the platform's
+                                    terms of service and understand that my profile will be activated only after
+                                    successful identity and skill verification.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary"
+                            style="width:100%;justify-content:center;margin-top:12px">
+                            Submit Registration →
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Sidebar Info -->
+                <div class="summary-card reveal">
+                    <h3>📋 Registration Process</h3>
+                    <div style="margin-bottom:24px">
+                        <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:20px">
+                            <div class="step-number"
+                                style="width:36px;height:36px;font-size:0.85rem;flex-shrink:0;margin:0">1</div>
+                            <div>
+                                <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:4px">Fill the Form</h4>
+                                <p style="font-size:0.8rem;color:var(--text-secondary)">Provide your personal details,
+                                    skills, experience, and government ID.</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:20px">
+                            <div class="step-number"
+                                style="width:36px;height:36px;font-size:0.85rem;flex-shrink:0;margin:0">2</div>
+                            <div>
+                                <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:4px">OTP Verification</h4>
+                                <p style="font-size:0.8rem;color:var(--text-secondary)">Verify your mobile number
+                                    through a one-time password.</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:20px">
+                            <div class="step-number"
+                                style="width:36px;height:36px;font-size:0.85rem;flex-shrink:0;margin:0">3</div>
+                            <div>
+                                <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:4px">Admin Review</h4>
+                                <p style="font-size:0.8rem;color:var(--text-secondary)">Our team verifies your identity
+                                    documents and skill details.</p>
+                            </div>
+                        </div>
+                        <div style="display:flex;gap:14px;align-items:flex-start">
+                            <div class="step-number"
+                                style="width:36px;height:36px;font-size:0.85rem;flex-shrink:0;margin:0">4</div>
+                            <div>
+                                <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:4px">Profile Activated ✓</h4>
+                                <p style="font-size:0.8rem;color:var(--text-secondary)">You receive a Verified Badge and
+                                    become visible to customers!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="padding-top:24px;border-top:1px solid var(--border-glass)">
+                        <h4 style="font-size:0.9rem;font-weight:700;margin-bottom:12px">📞 Need Help Registering?</h4>
+                        <p style="font-size:0.82rem;color:var(--text-secondary);line-height:1.8;margin-bottom:16px">
+                            If you have low digital literacy or need assistance, you can also register through our
+                            hybrid booking channels:
+                        </p>
+                        <div style="display:flex;flex-direction:column;gap:10px">
+                            <a href="https://t.me/smart_city_services_bot" target="_blank" class="btn btn-sm"
+                                style="background:rgba(0,136,204,0.12);color:#0088cc;border:1px solid rgba(0,136,204,0.25);justify-content:center">
+                                ✈️ Register via Telegram Bot
+                            </a>
+                            <div class="btn btn-sm"
+                                style="background:rgba(245,158,11,0.1);color:#f59e0b;border:1px solid rgba(245,158,11,0.25);justify-content:center;cursor:not-allowed">
+                                📞 Call Center 🚧 Coming Soon
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Success Modal -->
+    <div class="modal-overlay" id="register-modal">
+        <div class="modal">
+            <div class="modal-icon">🎉</div>
+            <h2>Registration Submitted!</h2>
+            <p>Your worker registration has been received successfully.</p>
+            <div class="booking-id" id="register-id">SCS-WRK-XXXXXX</div>
+            <p style="font-size:0.85rem">Our team will review your documents and verify your identity within
+                <strong>24-48 hours</strong>. You'll receive an SMS/Telegram confirmation once your profile is
+                activated.
+            </p>
+            <button class="btn btn-primary" onclick="closeModal('register-modal')" style="margin-top:8px">Got
+                it!</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <div class="logo-icon">🏙️</div>
+                        SmartCity Services
+                    </a>
+                    <p>Connecting verified skilled workers with service seekers through a transparent, trust-based
+                        digital platform.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="services.html">Services</a>
+                    <a href="workers.html">Find Workers</a>
+                    <a href="booking.html">Book Now</a>
+                    <a href="register.html">Register as Worker</a>
+                    <a href="about.html">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="services.html">Electricians</a>
+                    <a href="services.html">Plumbers</a>
+                    <a href="services.html">Construction</a>
+                    <a href="services.html">Painters</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Hybrid Booking</h4>
+                    <a href="https://t.me/smart_city_services_bot" target="_blank">✈️ Telegram Bot (Demo)</a>
+                    <a href="#" style="opacity:0.5;cursor:not-allowed;pointer-events:none">📞 Call Center 🚧</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Dispute Resolution</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Smart City Services. All rights reserved.</span>
+                <span>Aligned with Smart Cities Mission & Digital India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Worker Registration Form Handler
+        document.getElementById('worker-register-form')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const regId = 'SCS-WRK-' + Date.now().toString(36).toUpperCase();
+            document.getElementById('register-id').textContent = regId;
+            document.getElementById('register-modal').classList.add('active');
+        });
+    </script>
+</body>
+
+</html>
